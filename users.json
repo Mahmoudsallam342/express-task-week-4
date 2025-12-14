@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "username": "sallam",
+    "age": 20,
+    "email": "sallam@gmail.com",
+    "password": "sallam1"
+  },
+  {
+    "id": "22613691-276c-4f75-8d5c-e9199e93a4cd",
+    "username": "sallam2",
+    "age": 20,
+    "email": "sallam2@gmail.com",
+    "password": "sallam1"
+  }
+]
